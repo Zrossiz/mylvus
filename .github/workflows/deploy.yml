@@ -1,0 +1,7 @@
+name: mylvus-actions
+run-name: ${{ github.actor }} is running mylvus actions
+on: [push]
+jobs:
+    build:
+      runs-on: ubuntu-latest
+      steps:
