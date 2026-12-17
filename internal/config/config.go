@@ -69,7 +69,11 @@ func New() (*Config, error) {
 		return nil, err
 	}
 
-	cfg.Repository.SQLFilePath = fmt.Sprintf("%s/%s", curDBDir, cfg.Repository.SQLFilePath)
+	cfg.Repository.SQLFilePath = fmt.Sprintf(
+		"%s/%s",
+		curDBDir,
+		cfg.Repository.SQLFilePath,
+	)
 
 	return &cfg, nil
 }
